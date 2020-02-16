@@ -6,7 +6,7 @@ We do not require registration.
 The security of Your personal information is never compromised.
 We do not ask for location information through our mobile application.
 We do not send e-mail newsletter.
-# Required permissions
+## Required permissions
 Camera access is required to read bar codes on products when you hover on them the camera;
 Access to flash needed for its use as illumination (flashlight);
 Access to information about the network connections required for detection connection method to the Internet;
@@ -19,7 +19,7 @@ Internet access is required to extract the product info. The application is free
 Безопасность Вашей персональной информации не будет нарушена.
 Мы не просим информацию о местоположении через наше мобильное приложение.
 Мы не отправляем на электронную почту рассылку новостей.
-# Требуемые разрешения
+## Требуемые разрешения
 Доступ к камере требуется для считывания штрих-кодов на товарах при наведения на них фотокамеры;
 Доступ к вспышке необходим для ее использования в качестве подсветки (фонарика);
 Доступ к информации о сетевых соединениях необходим для обнаружения способа подключения к Интернет;
